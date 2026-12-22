@@ -44,7 +44,7 @@
 
 本项目在其基础上做了如下改进：改为自定义集成 + Config Flow，免去手改 `configuration.yaml`；Key 存入 HA 配置而非写死在脚本中；瓦片请求按坐标轮换 `t0`–`t7` 子域并附带 `referrerpolicy="no-referrer"`；支持在界面中切换矢量 / 影像 / 地形底图。
 
-天地图相关服务与 Key 申请由 [天地图](https://console.tianditu.gov.cn/) 提供，瓦片数据版权归天地图所有，请遵守其服务条款与调用配额。
+天地图相关服务与 Key 申请由 [天地图](https://console.tianditu.gov.cn/) 提供，瓦片数据版权归天地图所有，请遵守其服务条款与调用配额。集成的 `brand/` 图标取自[天地图官网](https://www.tianditu.gov.cn/)发布的官方标识，仅用于标识本集成所接入的服务；「天地图 / Map World」商标与标识版权归国家基础地理信息中心所有，详见 [NOTICE](NOTICE)。
 
 ## 许可证
 

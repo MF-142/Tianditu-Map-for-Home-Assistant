@@ -15,3 +15,16 @@ The full license text is distributed with this program in the LICENSE file.
 Map tiles and data are provided by Tianditu (https://console.tianditu.gov.cn/),
 copyright of their respective owners, and are used subject to the Tianditu
 service terms and quota. No map data is bundled in this repository.
+
+Brand assets
+------------
+The images under custom_components/tianditu_map/brand/ are derived from the
+official Tianditu (天地图 / Map World) marks published at:
+  https://www.tianditu.gov.cn/favicon.ico
+  https://www.tianditu.gov.cn/assets/logo-Tuu47PEg.svg
+"Tianditu" (天地图), "Map World" and the associated logos are trademarks and
+copyright of the National Geomatics Center of China (国家基础地理信息中心).
+They are reproduced here solely to identify the Tianditu service that this
+integration connects to. Their inclusion does not imply endorsement,
+affiliation, or any grant of trademark rights. All trademark rights remain
+with their respective owner.
