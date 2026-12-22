@@ -1,0 +1,30 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "天地图地图",
+        "description": "填写天地图控制台申请的「浏览器端」Key，安装后 HA 地图页将自动改用天地图底图。",
+        "data": {
+          "api_key": "天地图 Key"
+        }
+      }
+    },
+    "error": {
+      "invalid_key": "Key 不能为空"
+    },
+    "abort": {
+      "single_instance_allowed": "已配置过，请在集成的「配置」中修改 Key"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "天地图地图设置",
+        "data": {
+          "api_key": "天地图 Key",
+          "base_layer": "底图图层"
+        }
+      }
+    }
+  }
+}

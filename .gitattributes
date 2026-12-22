@@ -1,0 +1,9 @@
+# 统一以 LF 存储与检出，避免跨平台换行符差异
+* text=auto eol=lf
+
+*.py text eol=lf
+*.js text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+LICENSE text eol=lf
+NOTICE text eol=lf

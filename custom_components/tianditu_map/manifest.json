@@ -1,0 +1,13 @@
+{
+  "domain": "tianditu_map",
+  "name": "Tianditu Map",
+  "codeowners": ["@MF-142"],
+  "config_flow": true,
+  "dependencies": ["frontend"],
+  "documentation": "https://github.com/MF-142/Tianditu-Map-for-Home-Assistant",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/MF-142/Tianditu-Map-for-Home-Assistant/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}

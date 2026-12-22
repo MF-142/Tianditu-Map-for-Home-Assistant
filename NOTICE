@@ -1,0 +1,17 @@
+Tianditu Map for Home Assistant
+Copyright (C) 2026 lin (MF-142)
+
+This product includes software developed by NXY666 (GreatNXY):
+  * hass_tianditu.js
+    https://gist.github.com/NXY666/47104ba68473b338da61c7e59bcf8bcf
+  * Home Assistant Map Switcher Integration (ha-map-switcher)
+    https://github.com/NXY666/ha-map-switcher
+
+Original work Copyright (C) 2025 NXY666
+
+Licensed under the GNU Affero General Public License v3.0 (AGPL-3.0-only).
+The full license text is distributed with this program in the LICENSE file.
+
+Map tiles and data are provided by Tianditu (https://console.tianditu.gov.cn/),
+copyright of their respective owners, and are used subject to the Tianditu
+service terms and quota. No map data is bundled in this repository.
